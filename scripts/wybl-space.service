@@ -1,0 +1,12 @@
+[Unit]
+Description=Fetch and build the WYBL Space Firefly site
+Wants=network-online.target
+After=network-online.target docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+ExecStart=/srv/wybl-space/deploy-firefly.sh
+TimeoutStartSec=35min
