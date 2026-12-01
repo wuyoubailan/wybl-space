@@ -31,4 +31,8 @@ readlink /opt/1panel/apps/openresty/openresty/www/sites/wybl-space/index/firefly
 
 ## 主题迁移
 
-`main` 的当前项目为 Firefly，初次迁移提交为 `dc30f20`。如需查阅迁移前的 Fuwari 源码，可使用 `git show c6d7e39:README.md` 查阅旧版本说明，或在 Git 历史中浏览该提交。Firefly 的示例文章和主题署名仍在，模板的打赏功能和未配置的留言板已关闭。
+本站使用 CuteLeaf/Firefly 的公开 Fork，发布分支为 `main`。[发布仓库](https://github.com/wuyoubailan/wybl-space)
+
+本地将 Firefly 配置为 `upstream`。更新主题时，将 `upstream/master` 合并到 `main`，完成本地验证后再推送。[Firefly 上游](https://github.com/CuteLeaf/Firefly)
+
+迁移前的 Fuwari 历史（`c6d7e39`）、首次迁移到 Firefly 的提交（`dc30f20`）和回滚标签 `wybl-space-before-firefly-fork` 保存在私有备份仓库。Firefly 的示例文章和主题署名仍在，模板的打赏功能和未配置的留言板已关闭。[私有备份仓库](https://github.com/wuyoubailan/wybl-space-legacy)
